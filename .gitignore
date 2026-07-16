@@ -1,0 +1,18 @@
+# Local editors and operating systems
+.obsidian/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated storyboard deliverables
+storyboard-package.json
+outputs/
+

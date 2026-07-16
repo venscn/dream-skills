@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频分镜设计"
+  short_description: "把剧本转成可生成、可拼接、可校验的 AI 视频分镜包"
+  default_prompt: "Use $designing-ai-video-storyboards to turn this script into a production-ready AI video storyboard package."
